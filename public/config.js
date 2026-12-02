@@ -21,7 +21,7 @@ const wedding = {
   dateShort: "24/01/2027",
   dateISO: "2027-01-24",        // Formato ISO para Google Calendar
   day: "Domingo",
-  time: "15h30",
+  time: "15h00",
   dateObj: new Date("2027-01-24T15:30:00"),
 
   /* ----------------------------------------------------------
@@ -30,12 +30,12 @@ const wedding = {
   ceremony: {
     name: "Espaço Balboa",
     address: "Mairiporã — SP",
-    time: "15h30"
+    time: "15h00"
   },
 
   reception: {
     description: "Às 15h30",
-    time: "15h30"
+    time: "15h00"
   },
 
   /* ----------------------------------------------------------
