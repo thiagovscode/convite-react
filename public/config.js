@@ -34,7 +34,7 @@ const wedding = {
   },
 
   reception: {
-    description: "Às 15h30",
+    description: "Às 15h00",
     time: "15h00"
   },
 
