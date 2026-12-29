@@ -128,7 +128,7 @@ export const getApiBaseUrl = (): string => {
     }
 
     if (host.includes('github.io')) {
-      return 'https://casamento.southiagovasconcelos.workers.dev';
+      return 'https://convite-react-backend.onrender.com';
     }
   }
 

@@ -37,7 +37,7 @@ jobs:
       - name: Build project
         run: npm run build
         env:
-          VITE_API_URL: ${{ secrets.VITE_API_URL || vars.VITE_API_URL || 'https://casamento.southiagovasconcelos.workers.dev' }}
+          VITE_API_URL: ${{ secrets.VITE_API_URL || vars.VITE_API_URL || 'https://convite-react-backend.onrender.com' }}
         
       - name: Setup Pages
         uses: actions/configure-pages@v4
