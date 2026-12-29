@@ -141,4 +141,4 @@ convite-react/
 
 O sistema foi rigorosamente otimizado para dispositivos móveis:
 - **Convidados:** Fluidez total ao abrir o convite no smartphone direto do WhatsApp ou redes sociais.
-- **Portaria & Recepção:** O leitor de QR Code e a interface de check-in foram construídos pensados no uso em tablets e smartphones dos recepcionistas, permitindo conferência e validação rápida por convidado.
+- **Portaria & Recepção:** O leitor de QR Code e a interface de check-in foram construídos pensados no uso em tablets e smartphones dos recepcionistas, permitindo conferência e validação rápida por convidado..
